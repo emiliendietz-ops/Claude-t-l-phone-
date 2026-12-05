@@ -1,0 +1,13 @@
+{
+  "name": "assistant-vocal",
+  "version": "1.0.0",
+  "description": "Assistant vocal (navigateur) couple a Claude",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
+    "express": "^4.21.0"
+  }
+}
